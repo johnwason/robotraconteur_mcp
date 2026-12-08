@@ -1,6 +1,6 @@
 {
     "name": "robotraconteur-mcp",
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "MCP server that lets AI applications find and use Robot Raconteur services",
     "license": "Apache-2.0",
     "author": "Wason Technology, LLC",
@@ -27,8 +27,8 @@
     "dependencies": {
         "@modelcontextprotocol/server": "2.4.0",
         "mingo": "7.2.7",
-        "robotraconteur": "0.1.1",
-        "robotraconteur-node": "0.1.1",
+        "robotraconteur": "0.1.2",
+        "robotraconteur-node": "0.1.2",
         "zod": "4.6.7"
     },
     "devDependencies": {

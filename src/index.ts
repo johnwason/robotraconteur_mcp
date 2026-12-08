@@ -102,7 +102,7 @@ const PARALLEL_NOTE = "Tool calls sent together may run at the same time, in any
 
 export function createServer(tools: BridgeTools, sequences = new SequenceRunner(tools)): McpServer
 {
-    const server = new McpServer({ name: "robotraconteur-mcp", version: "0.1.0" }, {
+    const server = new McpServer({ name: "robotraconteur-mcp", version: "0.1.1" }, {
         instructions: "Robot Raconteur is a communication framework for robots and other devices. Values use SI units and radians unless the service documentation says otherwise: meters, seconds, kilograms, newtons, radians, and radians per second."
     });
 
